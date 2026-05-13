@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-telegram-bot==20.7
+google-generativeai
+python-dotenv
+aiosqlite
+python-multipart
+passlib[bcrypt]
+python-jose[cryptography]
+chardet

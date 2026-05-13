@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { @apply bg-surface-100 text-slate-800 font-sans antialiased; }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-transparent; }
+  ::-webkit-scrollbar-thumb { @apply bg-slate-200 rounded-full hover:bg-slate-300 transition-colors; }
+}
+
+@layer components {
+  .card { @apply bg-white border border-slate-100/60 rounded-2xl shadow-soft transition-all duration-300 hover:shadow-card; }
+  .btn-primary { @apply bg-primary-600 hover:bg-primary-700 text-white px-5 py-2.5 rounded-xl text-sm font-semibold shadow-md shadow-primary-500/20 transition-all active:scale-95; }
+  .btn-ghost { @apply hover:bg-slate-50 text-slate-500 hover:text-slate-800 px-4 py-2.5 rounded-xl text-sm font-medium transition-all; }
+  .input { @apply bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-primary-500 focus:ring-4 focus:ring-primary-500/10 transition-all w-full shadow-sm; }
+  .badge { @apply inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-semibold; }
+  
+  .badge-beklemede { @apply badge bg-slate-100 text-slate-600; }
+  .badge-hazirlaniyor { @apply badge bg-primary-50 text-primary-600; }
+  .badge-kargoda { @apply badge bg-amber-50 text-amber-600; }
+  .badge-teslim { @apply badge bg-emerald-50 text-emerald-600; }
+  .badge-kritik { @apply badge bg-rose-50 text-rose-600; }
+}
